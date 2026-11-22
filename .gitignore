@@ -8,3 +8,11 @@ logs/
 results/coding.json
 results/analysis/
 .DS_Store
+OneDrive/
+OneDrive
+results/interactions.csv
+results/low_rated_queries.csv
+results/participants.csv
+results/tasks.csv
+results/metrics.txt
+results/sus/
