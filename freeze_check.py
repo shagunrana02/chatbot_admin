@@ -99,7 +99,7 @@ def main():
         f"- {len(docs)} documents in {len(topics)} topics: "
         + ", ".join(f"{t} ({sum(d['topic'] == t for d in docs)})" for t in topics),
         f"- Documents with hidden keywords: {sum(1 for d in docs if d.get('keywords'))}",
-        "- Version: v2 (synonym keywords added using the Bitext dev split only)",
+        "- Version: v3 (synonym keywords from the Bitext dev split only, plus pre-study refinements after the pilot)",
         "",
         "## Task check (one natural question per task)",
         "",
